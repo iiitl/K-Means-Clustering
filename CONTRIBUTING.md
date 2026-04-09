@@ -1,4 +1,4 @@
-# Contributing to ML Arena 4
+# Contributing to K-Means-Clustering
 
 This repo contains the K-Means Clustering problem.
 
